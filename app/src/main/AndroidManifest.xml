@@ -117,6 +117,12 @@
             tools:targetApi="n">
         </activity>
 
+        <activity
+            android:name=".app.fileimport.TermuxFileImportActivity"
+            android:exported="false"
+            android:label="Import files"
+            android:theme="@style/Theme.TermuxApp.DayNight.NoActionBar" />
+
         <activity-alias
             android:name=".app.api.file.FileShareReceiverActivity"
             android:exported="true"
